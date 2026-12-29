@@ -134,38 +134,41 @@ img {
   color: #1b2230;
   background-color: #ffb020;
 }
-.add-link{
+
+.add-link {
   display: block;
   padding: 10px 16px;
   border-radius: 8px;
-  align-items: center;
-  text-decoration: none;
   font-weight: 700;
-  color:#ffffff ;
-  background-color:#1d4ed8 ;
   text-align: center;
+  text-decoration: none;
+  color: #ffffff;
+  background-color: #1d4ed8;
 }
-.product-card{
-  padding: 12px;
-  border-radius: 12px;
-  background-color: #ffffff;
-  border: 1px solid #d6dce5;
+
+.product-card {
   flex-basis: 100%;
   flex-grow: 1;
+  padding: 12px;
+  border: 1px solid #d6dce5;
+  border-radius: 12px;
+  background-color: #ffffff;
 }
-.filter-panel{
+
+.filter-panel {
   display: none;
   padding: 16px;
   border: 1px solid #d6dce5;
-  background-color: #ffffff;
   border-radius: 12px;
+  background-color: #ffffff;
 }
-.product-grid{
+
+.product-grid {
   display: flex;
   flex-wrap: wrap;
   gap: 16px;
-
 }
-main{
+
+main {
   padding: 16px;
 }
